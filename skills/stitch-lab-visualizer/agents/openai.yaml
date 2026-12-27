@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stitch Lab Fabric Visualizer"
+  short_description: "Preview upholstery fabrics on real furniture photos"
+  default_prompt: "Use $stitch-lab-visualizer to preview this fabric on my furniture photo, keeping the frame, seams and room unchanged."
