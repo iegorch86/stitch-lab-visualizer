@@ -2,7 +2,7 @@
 
 Preview a customer's furniture in a chosen fabric using a photo and a supplier link or swatch. The skill guides an image-capable assistant through fabric identification, pattern scale, editing and visual inspection.
 
-**v0.2 · Phase 1 · Field testing** — This repository contains a portable skill and an optional Python 3 calculator. It has no paid API dependency. Image editing, browsing and usage limits depend on your host. A text-only agent can prepare an edit brief. A standalone renderer and plugin are outside this release.
+This repository contains a portable skill and an optional Python 3 calculator. It has no paid API dependency. Image editing, browsing and usage limits depend on your host. A text-only agent can prepare an edit brief. A standalone renderer and plugin are outside this release.
 
 ## Try a project
 
